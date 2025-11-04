@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Materi: Struktur Atom — Lengkap & Berwarna</title>
+  <style>
+    /* Warna dan tipografi */
+    :root{
+      --bg:#0f172a; /* dark navy */
+      --card:#071132;
+      --accent:#06b6d4; /* cyan */
+      --accent2:#f59e0b; /* amber */
+      --muted:#93c5fd; /* light blue */
+      --text:#e6eef8;
+      --panel:#0b1220;
+      --green:#34d399;
+      --pink:#b14555;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,var(--bg),#071232);color:var(--text);line-height:1.6}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:baseline;gap:16px}
+    header h1{margin:0;font-size:1.6rem;color:var(--accent)}
+    header p{margin:0;color:var(--muted)}
+
+    .card{background:linear-gradient(180deg,var(--card),#06102a);padding:18px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    h2{color:var(--accent2);margin-top:0}
+    h3{color:var(--accent);}
+    .muted{color:var(--muted)}
+
+    /* colorful blocks */
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:white;font-weight:600}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px}
+    @media(min-width:900px){.grid{grid-template-columns:2fr 1fr}}
+
+    /* definisi list */
+    dl{display:grid;grid-template-columns:180px 1fr;gap:8px 12px}
+    dt{font-weight:800;color:var(--pink)}
+
+    /* box fokus */
+    .focus{background:linear-gradient(90deg, rgba(6,182,212,0.06), rgba(245,158,11,0.03)); padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+
+    /* contoh kode kecil */
+    pre{background:#021022;padding:12px;border-radius:8px;overflow:auto;border:1px solid rgba(255,255,255,0.02)}
+
+    /* tabel warna */
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:8px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+    th{background:linear-gradient(90deg, rgba(6,182,212,0.08), rgba(124,58,237,0.06));}
+
+    /* SVG styling */
+    .diagram{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:center}
+
+    footer{margin-top:18px;color:var(--muted);font-size:0.95rem;text-align:center}
+  </style>
+</head>
+<body>
+  <main class="container card">
+    <header>
+      <div style="flex:1">
+        <h1>Materi Lengkap: Struktur Atom</h1>
+        <p class="muted">Pembahasan: partikel subatom, model atom, konfigurasi elektron, isotop & ion. Disusun ringkas, berwarna, dan siap untuk bahan ajar.</p>
+      </div>
+      <div style="text-align:right">
+        <span class="badge">Pendidikan • Kimia</span>
+      </div>
+    </header>
+
+    <section style="margin-top:18px" class="grid">
+      <article>
+        <h2>1. Pengantar — Apa itu atom?</h2>
+        <p class="muted">Atom adalah satuan terkecil dari materi yang masih mempertahankan sifat kimia unsur tersebut. Atom tersusun dari inti (nukleus) dan elektron yang mengelilingi inti pada tingkat energi tertentu.</p>
+
+        <h3>Subpartikel utama</h3>
+        <dl>
+          <dt>Proton (p⁺)</dt>
+          <dd>Partikel bermuatan positif. Jumlah proton (Z) menentukan nomor atom dan identitas unsur.</dd>
+
+          <dt>Neutron (n⁰)</dt>
+          <dd>Partikel netral (tanpa muatan). Proton + neutron ≈ massa inti (massa atom kasar).</dd>
+
+          <dt>Elektron (e⁻)</dt>
+          <dd>Partikel bermuatan negatif yang berada di sekitar inti pada orbital/tingkat energi. Jumlah elektron (untuk atom netral) = jumlah proton.</dd>
+        </dl>
+
+        <h2>2. Notasi & Istilah penting</h2>
+        <p class="muted">Beberapa notasi umum:</p>
+        <ul class="muted">
+          <li><strong>Nomor atom (Z)</strong>: jumlah proton.</li>
+          <li><strong>Nomor massa (A)</strong>: proton + neutron.</li>
+          <li><strong>Isotop</strong>: unsur yang sama (Z sama) tetapi A berbeda (jumlah neutron berbeda).</li>
+          <li><strong>Ions</strong>: atom yang kehilangan/menangkap elektron → bermuatan + atau -.</li>
+        </ul>
+
+        <h2>3. Model-model atom (ringkasan)</h2>
+        <p class="muted">Sejarah singkat model atom:</p>
+        <ol class="muted">
+          <li><strong>Model Dalton (awal)</strong>: atom sebagai partikel padat.</li>
+          <li><strong>Model Thomson</strong>: "plum pudding" (elektron tersebar dalam muatan positif).</li>
+          <li><strong>Model Rutherford</strong>: inti kecil padat bermuatan positif + elektron mengelilingi (hasil percobaan hamburan partikel alfa).</li>
+          <li><strong>Model Bohr</strong>: elektron pada orbit diskret (tingkat energi) — berguna untuk menjelaskan spektrum atom hidrogen.</li>
+          <li><strong>Model Mekanika Kuantum</strong>: orbital berbentuk berbeda (s,p,d,f) dan probabilistik — model paling akurat saat ini.</li>
+        </ol>
+
+        <div class="focus" aria-hidden="false">
+          <h3>Inti: model Bohr vs. model kuantum</h3>
+          <p class="muted">Model Bohr memudahkan visualisasi elektron di tingkat energi (kulit K, L, M,...). Namun untuk akurasi kimia dan fisika modern, model kuantum (orbital, bilangan kuantum) lebih tepat.</p>
+        </div>
+
+        <h2>4. Konfigurasi elektron (aturan praktis)</h2>
+        <p class="muted">Konfigurasi elektron menunjukkan distribusi elektron ke subkulit/orbital. Aturan dasar:</p>
+        <ul class="muted">
+          <li><strong>Aufbau principle</strong>: elektron mengisi orbital dengan energi terendah terlebih dahulu (1s → 2s → 2p → 3s ...).</li>
+          <li><strong>Pauli exclusion principle</strong>: setiap orbital maksimal menampung 2 elektron dengan spin berlawanan.</li>
+          <li><strong>Hund's rule</strong>: pada subkulit degenerate (mis. 2p), elektron mengisi orbital satu per satu dengan spin sama sebelum berpasangan.</li>
+        </ul>
+
+        <h4>Contoh konfigurasi</h4>
+        <table>
+          <thead><tr><th>Unsur</th><th>Nomor atom (Z)</th><th>Konfigurasi elektron (singkat)</th></tr></thead>
+          <tbody>
+            <tr><td>Hidrogen (H)</td><td>1</td><td>1s¹</td></tr>
+            <tr><td>Karbon (C)</td><td>6</td><td>1s² 2s² 2p²</td></tr>
+            <tr><td>Oksigen (O)</td><td>8</td><td>1s² 2s² 2p⁴</td></tr>
+            <tr><td>Natrium (Na)</td><td>11</td><td>1s² 2s² 2p⁶ 3s¹</td></tr>
+            <tr><td>Klor (Cl)</td><td>17</td><td>1s² 2s² 2p⁶ 3s² 3p⁵</td></tr>
+            <tr><td>Argon (Ar)</td><td>18</td><td>1s² 2s² 2p⁶ 3s² 3p⁶</td></tr>
+          </tbody>
+        </table>
+
+        <h2>5. Kulit elektron — aturan jumlah maksimum</h2>
+        <p class="muted">Jumlah maksimal elektron pada kulit ke-n: 2n² (n = 1,2,3,...). Praktis untuk kulit pertama: K(2), L(8), M(18), N(32) (namun pengisian mengikuti energi orbital bukan hanya n).</p>
+
+        <h2>6. Isotop & Ion</h2>
+        <p class="muted">Contoh:</p>
+        <ul class="muted">
+          <li><strong>Karbons</strong>: C-12 (6p,6n), C-14 (6p,8n). Kedua isotop tetap karbon karena Z=6 sama.</li>
+          <li><strong>Ions</strong>: Na⁺ (11p,10e) setelah kehilangan 1 elektron; Cl⁻ (17p,18e) setelah menangkap 1 elektron.</li>
+        </ul>
+
+        <h2>7. Periodik & hubungan dengan struktur atom</h2>
+        <p class="muted">Posisi unsur di tabel periodik berkaitan langsung dengan konfigurasi elektronnya — golongan menunjukkan elektron valensi (terluar) yang menentukan sifat kimia (mis. alkali, halogen).</p>
+
+        <h2>8. Contoh soal & pembahasan singkat</h2>
+        <ol class="muted">
+          <li><strong>Soal:</strong> Tentukan konfigurasi elektron untuk Cl (Z=17).
+            <div class="muted">Jawab: 1s² 2s² 2p⁶ 3s² 3p⁵ (Total 17 elektron).</div>
+          </li>
+          <li><strong>Soal:</strong> Berapa proton, neutron, elektron pada Na⁺ dengan massa 23?
+            <div class="muted">Jawab: Proton = 11 (Z), Neutron = 23-11 = 12, Elektron = 10 (karena ion +1).</div>
+          </li>
+        </ol>
+
+        <h2>9. Ringkasan cepat (cheat-sheet)</h2>
+        <ul class="muted">
+          <li>Z = jumlah proton = nomor atom.</li>
+          <li>A = proton + neutron = nomor massa.</li>
+          <li>Elektron netral = Z. Untuk ion: elektron = Z ± charge.</li>
+          <li>Konfigurasi mengikuti Aufbau, Pauli, Hund.</li>
+        </ul>
+
+      </article>
+
+      <aside style="padding-left:12px">
+        <div class="card" style="padding:12px;margin-bottom:12px">
+          <h3>Diagram visual (Bohr sederhana)</h3>
+          <div class="diagram">
+            <!-- Simple SVG Bohr model examples for H and Na -->
+            <svg width="220" height="220" viewBox="0 0 220 220" aria-label="Model Bohr: Hidrogen" role="img">
+              <rect width="220" height="220" fill="transparent" />
+              <g transform="translate(110,110)">
+                <circle r="36" fill="#fde68a" stroke="#f59e0b" stroke-width="2" />
+                <text x="-10" y="6" fill="#061028" font-weight="700">H</text>
+                <circle r="70" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4 6" />
+                <circle cx="70" r="6" fill="#06b6d4" />
+              </g>
+            </svg>
+
+            <svg width="220" height="220" viewBox="0 0 220 220" aria-label="Model Bohr: Natrium" role="img">
+              <rect width="220" height="220" fill="transparent" />
+              <g transform="translate(110,110)">
+                <circle r="36" fill="#fde2e2" stroke="#fb7185" stroke-width="2" />
+                <text x="-12" y="6" fill="#061028" font-weight="700">Na</text>
+                <circle r="50" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="4 6" />
+                <circle r="85" fill="none" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4 6" />
+                <!-- electrons (11): 2 on inner, 8 on next, 1 outer -->
+                <!-- inner 2 -->
+                <circle cx="50" cy="0" r="6" fill="#34d399" />
+                <circle cx="-50" cy="0" r="6" fill="#34d399" />
+                <!-- mid 8 (approx) -->
+                <circle cx="0" cy="-85" r="6" fill="#7c3aed" />
+                <circle cx="60" cy="-60" r="6" fill="#7c3aed" />
+                <circle cx="85" cy="0" r="6" fill="#7c3aed" />
+                <circle cx="60" cy="60" r="6" fill="#7c3aed" />
+                <circle cx="0" cy="85" r="6" fill="#7c3aed" />
+                <circle cx="-60" cy="60" r="6" fill="#7c3aed" />
+                <circle cx="-85" cy="0" r="6" fill="#7c3aed" />
+                <circle cx="-60" cy="-60" r="6" fill="#7c3aed" />
+                <!-- outer 1 -->
+                <circle cx="120" cy="0" r="6" fill="#06b6d4" />
+              </g>
+            </svg>
+          </div>
+          <p class="muted">Catatan: diagram Bohr bersifat ilustratif untuk memahami kulit elektron — bukan representasi mekanika kuantum yang akurat.</p>
+        </div>
+
+        <div class="card" style="padding:12px">
+          <h3>Istilah singkat</h3>
+          <table>
+            <tbody>
+              <tr><th>Istilah</th><th>Arti singkat</th></tr>
+              <tr><td>Orbital</td><td>Area probabilitas untuk menemukan elektron (s, p, d, f)</td></tr>
+              <tr><td>Valensi</td><td>Elektron pada kulit terluar yang menentukan reaktivitas</td></tr>
+              <tr><td>Isotop</td><td>Unsur dengan jumlah neutron berbeda</td></tr>
+              <tr><td>Ioni</td><td>Atom bermuatan akibat kehilangan/penangkapan elektron</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="padding:12px;margin-top:12px">
+          <h3>Latihan singkat</h3>
+          <ol class="muted">
+            <li>Tuliskan konfigurasi elektron untuk O (Z=8).</li>
+            <li>Jika suatu unsur memiliki Z=12 dan A=24, berapa neutronnya?</li>
+            <li>Apa perbedaan antara elektron valensi dan elektron inti?</li>
+          </ol>
+          <p class="muted"><em>Jawaban di akhir materi.</em></p>
+        </div>
+
+      </aside>
+    </section>
+
+    <section style="margin-top:14px;" class="card">
+      <h2>Penjelasan lanjutan — Bilangan kuantum singkat</h2>
+      <p class="muted">Dalam model kuantum, keadaan elektron dijelaskan oleh 4 bilangan kuantum:</p>
+      <dl>
+        <dt>n (bilangan kuantum utama)</dt>
+        <dd>Menentukan tingkat energi (kulit). n = 1,2,3,...</dd>
+        <dt>l (bilangan azimut)</dt>
+        <dd>Menentukan bentuk orbital: l = 0 (s), 1 (p), 2 (d), 3 (f).</dd>
+        <dt>m (magnetik)</dt>
+        <dd>Orientasi orbital (nilai dari -l hingga +l).</dd>
+        <dt>s (spin)</dt>
+        <dd>Spin elektron: +1/2 atau -1/2.</dd>
+      </dl>
+
+      <h3>Contoh singkat</h3>
+      <p class="muted">Elektron 2p memiliki n=2 dan l=1. Ada tiga orbital p (m = -1, 0, +1).</p>
+    </section>
+
+    <section style="margin-top:12px" class="card">
+      <h2>Jawaban latihan</h2>
+      <ol class="muted">
+        <li>O (Z=8): 1s² 2s² 2p⁴.</li>
+        <li>Neutron = A - Z = 24 - 12 = 12.</li>
+        <li>Elektron valensi = elektron pada kulit terluar yang terlibat dalam ikatan kimia; elektron inti = elektron pada kulit dalam yang tidak langsung terlibat.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <small>Materi ini dibuat untuk keperluan pembelajaran. Jika mau saya bisa ubah ke versi cetak (PDF) atau tambahkan soal latihan lengkap beserta kunci.</small>
+    </footer>
+  </main>
+</body>
+</html>
